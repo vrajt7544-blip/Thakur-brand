@@ -1,0 +1,14 @@
+{
+  "name": "vraj-fb-auto-sender",
+  "version": "1.0.0",
+  "description": "Facebook Auto Message Sender by Vraj",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2",
+    "fca-project-orion": "^1.1.9"
+  }
+}
